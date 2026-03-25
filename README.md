@@ -165,6 +165,18 @@ Or use Live Server in VS Code.
 GitHub: https://github.com/Dakshanreddym
 
 ---
+expense-tracker/
+│
+├── backend/
+│   ├── app.py              # Flask REST API handling data processing
+│   ├── config.py           # Configuration management (Mongo URI)
+│   └── requirements.txt    # Python dependencies
+│
+├── frontend/
+│   ├── index.html          # Clean & semantic UI markup
+│   ├── style.css           # Modern, variable-based CSS with dark-mode
+│   └── script.js           # Async API fetch logic and state rendering
+└── README.md
 
 ## ⭐ Support
 
